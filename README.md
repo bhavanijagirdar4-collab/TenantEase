@@ -1,5 +1,17 @@
-TenantEase is an all-in-one rental management solution designed to bridge the communication gap between property owners and tenants.
-• Centralized Property & Lease Tracking: Manage multiple buildings, units, tenant profiles, and lease timelines from a single interface.
-• Transparent Rent & Expense Management: Monitor paid, pending, and overdue rent statuses alongside security deposits and automated reminders.
-• Issue & Maintenance Workflow: Tenants can log repair requests with priority levels, while property managers track status updates from submission to resolution.
-• Role-Based Experience: Dedicated views tailored to the daily needs of both landlords/admins and tenants.
+# Real Estate Rental and Tenant Management System - Property Plus
+
+Property Plus is a real estate rental and tenant management system. It is a web application that allows two types of users to use the application. The two types of users are the owner and the tenant. The owner can post a property for rent, manage tenants, register rent payment, and create a property lease. The tenant can search and filter properties, view property details, send an email to the owner of the property, and use the built-in chat application for communication between the owner and the tenant.
+
+
+
+## Features
+
+- Post a property for rent
+- Search and filter properties
+- View property details
+- Built-in Chat Application for communication between owner and tenant
+- Secure JWT authentication using access and refresh tokens
+- Send emails between owner and tenant
+- Create Property Lease
+- Manage tenants
+- Register Rent Payment
